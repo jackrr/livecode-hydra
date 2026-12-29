@@ -1,0 +1,58 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+}
+
+#hydra {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+}
+
+#editor {
+  position: fixed;
+  inset: 0;
+  overflow: auto;
+}
+
+#editor.hidden, #status.hidden {
+  display: none;
+}
+
+#editor .cm-editor,
+#editor .cm-gutters {
+  background: transparent !important;
+  font-size: 16px;
+}
+
+#editor .cm-editor {
+  height: 100%;
+}
+
+#editor .cm-line {
+  width: fit-content;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+#editor .cm-activeLine {
+  background: rgba(0, 0, 0, 0.8) !important;
+}
+
+#status {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 4px 8px;
+  font: 13px monospace;
+  color: #ccc;
+  background: rgba(0, 0, 0, 0.7);
+  white-space: pre-wrap;
+}
+
+#status.error {
+  color: #ff6b6b;
+}
